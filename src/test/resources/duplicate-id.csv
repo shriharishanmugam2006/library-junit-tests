@@ -1,0 +1,4 @@
+book_id,title,author,category,year,status,borrower_id,due_date
+B001,First Copy,A. Author,Software,2020,available,,
+B002,Other Book,B. Author,Data,2019,available,,
+B001,Second Copy,C. Author,Software,2021,available,,
