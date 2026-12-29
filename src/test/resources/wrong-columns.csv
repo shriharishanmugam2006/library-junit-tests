@@ -1,0 +1,3 @@
+book_id,title,author,category,year,status,borrower_id,due_date
+B001,Ok Book,A. Author,Software,2020,available,,
+B002,Too Short,B. Author
